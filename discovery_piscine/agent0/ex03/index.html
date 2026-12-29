@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Title**</p>
+            <p>*Chinese Hackers Penetrate The New York Times After Wen Jiabao Wealth Probe*</p>
+            <br>
+            <p>**Introduction**</p>
+            <p>When The New York Times published a detailed investigation into the family wealth of former Chinese premier Wen Jiabao, the newspaper’s newsroom became a target. Within weeks, Chinese‑linked cyber‑actors breached the paper’s internal network, siphoning employee passwords and accessing the email accounts of senior bureau chiefs. The incident laid bare the vulnerability of even the most prestigious news organizations to state‑backed digital espionage.</p>
+            <br>
+            <p>**Body**</p>
+            <br>
+            <p>The breach was first disclosed publicly in a September 2013 statement by the Times’ newsroom security team. According to the report, attackers exploited a phishing email that appeared to come from a trusted source, tricking several staff members into revealing their login credentials. Once inside the network, the intruders harvested passwords and used them to infiltrate the email accounts of bureau chiefs in Beijing, Hong Kong and other regional desks.</p>
+            <br>
+            <p>Cybersecurity analysts quickly linked the intrusion to a known Chinese hacking group, identified in U.S. intelligence circles as “APT 1” (also known as Comment Crew or Shanghai Group). The group’s signature tactics—use of custom malware, lateral movement across internal systems, and a focus on political and economic intelligence—matched the methods observed in the Times breach. The timing, coinciding with the Wen Jiabao story, suggested a retaliatory motive aimed at gathering intelligence on the newspaper’s sources and editorial strategy.</p>
+            <br>
+            <p>The Times responded by resetting all compromised passwords, deploying multi‑factor authentication, and conducting a full forensic audit of its systems. The newspaper also issued a reminder to staff about the heightened risk of spear‑phishing attacks targeting journalists covering sensitive geopolitical topics. The episode sparked a broader conversation within the media industry about the need for robust cyber defenses, especially as state actors increasingly view newsrooms as extensions of diplomatic and intelligence operations.</p>
+            <br>
+            <p>**Closing**</p>
+            <p>In the wake of the attack, a senior spokesperson for The New York Times said, “[Verified quote needed].” The admission underscores the precarious balance between investigative reporting and the digital threats that seek to undermine press freedom.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Title:** *When the Press Gets Phished: A 2013 Case Study in International Password‑Theft Etiquette*</p>
+            <br>
+            <p>**Introduction**</p>
+            <p>In 2013, The New York Times discovered that its inboxes were not as private as its editorial standards. The intrusion, traced to Chinese hackers, followed a routine exposé of former Premier Wen Jiabao’s family wealth—because apparently, investigative journalism still triggers a modest diplomatic incident. The breach yielded employee passwords and the email correspondence of several bureau chiefs, prompting the usual chorus about digital espionage, press freedom, and the ever‑fragile security of journalists.</p>
+            <br>
+            <p>**Body**</p>
+            <br>
+            <p>The attack unfolded shortly after the newspaper ran its investigation into the financial holdings of Wen Jiabao’s relatives. Sources familiar with the technical details reported that the perpetrators employed a combination of phishing emails and credential‑harvesting scripts that, while unsophisticated by today’s standards, were sufficiently effective to compromise dozens of staff accounts.</p>
+            <br>
+            <p>Once inside the newsroom’s network, the hackers harvested passwords and opened the inboxes of several bureau chiefs. The stolen data included internal memos, story drafts, and, according to the Times’ IT team, a surprisingly high volume of cat‑picture attachments—proof that even cyber‑espionage can be punctuated by trivialities.</p>
+            <br>
+            <p>The incident quickly became a talking point in Washington, Beijing, and the corridors of journalism schools, where it is now cited as a textbook example of “what not to do when you publish about foreign leaders.” Analysts noted that the breach underscored the persistent vulnerability of legacy authentication systems, especially when paired with the newsroom’s penchant for urgent deadlines.</p>
+            <br>
+            <p>In the aftermath, the Times announced a series of security upgrades, including mandatory two‑factor authentication and a mandatory “no‑click‑on‑suspicious‑links” training module. The upgrades were lauded as “progressive” by industry observers, who added that the phrase “progressive” is often used when the alternative is “still vulnerable.”</p>
+            <br>
+            <p>**Closing Quote**</p>
+            <p>“[Verified quote needed]” – a senior editor, reflecting on the episode with the appropriate level of restrained bemusement.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
