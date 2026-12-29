@@ -46,16 +46,21 @@ In 2013, The New York Times was targeted by a cyberattack linked to Chinese hack
 
 **Prompt 3 result:**
 
-1. Hacked for the Truth: Inside China’s Cyberattack on The New York Times.
-2. The Price of Investigative Journalism: China’s Cyberattack on The New York Times.
-3. Silencing the Story: How Chinese Hackers Targeted The New York Times.
-4. When the Story Became the Target: Inside the 2013 New York Times Hack.
-5. Behind the Hack: China’s Digital Retaliation Against The New York Times.
+1. Hacked for the Truth: Inside China’s Cyberattack on The New York Times
+Connects the newspaper’s investigative reporting to the apparent motive behind the attack, creating an immediate sense of conflict.
 
-Each title was accompanied by a one-sentence explanation of why it works.
+2. The Price of Investigative Journalism: China’s Cyberattack on The New York Times
+Highlights the risks journalists face when reporting on powerful political figures and their families.
 
-Strongest editorial choice: When the Story Became the Target.
+3. Silencing the Story: How Chinese Hackers Targeted The New York Times
+Creates urgency by framing the cyberattack within the broader threat of digital intimidation against the press.
 
-**What I would change:**
+4. When the Story Became the Target: Inside the 2013 New York Times Hack
+Uses a compelling contrast to connect the newspaper’s reporting on Wen Jiabao’s family wealth to the subsequent breach.
+
+5. Behind the Hack: China’s Digital Retaliation Against The New York Times
+Signals an investigative account while emphasizing the reported connection between the newspaper’s investigation and the cyberattack.
+
+Strongest editorial choice: When the Story Became the Target — concise, memorable, and particularly effective at capturing how investigative journalism can become a target of digital espionage.
 
 I would ask the AI to use more precise language when describing the attackers and their motives, avoiding claims that are not fully established. I would also ask for titles that are more specific, engaging, and fact-based while maintaining an investigative journalistic style.
